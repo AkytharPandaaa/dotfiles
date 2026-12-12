@@ -47,8 +47,8 @@ if status is-interactive
     alias ls "ls -1"
     alias rm "rm -v"
     alias rsync "rsync -avSAXHP"
-    # alias yay "yay --sudoloop"
-    alias yay "echo 'yay is deactivated in config.fish'"
+    alias yay "yay --sudoloop"
+    # alias yay "echo 'yay is deactivated in config.fish'"
 
     # conditionals
     if command -q eza
@@ -66,6 +66,7 @@ if status is-interactive
     alias gp "git pull && git push"
     alias gs "git status -sb"
     alias gsubinit "git submodule update --init --recursive"
+    alias gsubpull "git pull && git submodule update --init --recursive"
 
     # starship
     starship init fish | source
