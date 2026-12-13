@@ -43,7 +43,7 @@ return {
 				"ltex_plus",
 				"lua_ls",
 				"millet",
-				"omnisharp",
+				-- "omnisharp",
 				"openscad_lsp",
 				"powershell_es",
 				"pyright",
