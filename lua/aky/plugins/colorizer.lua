@@ -29,7 +29,7 @@ return {
 						},
 					},
 					xterm = { enable = true }, -- xterm 256-color codes (#xNN, \e[38;5;NNNm)
-					xcolor = { enable = false }, -- LaTeX xcolor expressions (e.g. red!30)
+					xcolor = { enable = true }, -- LaTeX xcolor expressions (e.g. red!30)
 				},
 				display = {
 					mode = { "background", "virtualtext" }, -- string or list: "background"|"foreground"|"underline"|"virtualtext"
@@ -38,7 +38,7 @@ return {
 						dark_fg = "#ffffff", -- text color on dark backgrounds
 					},
 					virtualtext = {
-						char = "■", -- character used for virtualtext
+						char = "󰝥", -- character used for virtualtext
 						position = "eol", -- "eol"|"before"|"after"
 						hl_mode = "foreground", -- "background"|"foreground"
 					},
