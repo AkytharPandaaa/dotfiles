@@ -32,7 +32,7 @@ return {
 					xcolor = { enable = false }, -- LaTeX xcolor expressions (e.g. red!30)
 				},
 				display = {
-					mode = "background" | "virtualtext", -- string or list: "background"|"foreground"|"underline"|"virtualtext"
+					mode = { "background", "virtualtext" }, -- string or list: "background"|"foreground"|"underline"|"virtualtext"
 					background = {
 						bright_fg = "#000000", -- text color on bright backgrounds
 						dark_fg = "#ffffff", -- text color on dark backgrounds
