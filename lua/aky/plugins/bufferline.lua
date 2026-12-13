@@ -5,7 +5,7 @@ return {
 	opts = {
 		options = {
 			mode = "tabs", -- or buffers
-			separator_style = "slant",
+			-- separator_style = "slant",
 		},
 	},
 }
