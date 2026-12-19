@@ -59,16 +59,19 @@ return {
 				"ast-grep", -- c, java, c#, formatter
 				"autopep8", -- python formatter
 				"beautysh", -- sh formatter
-				"black", -- python formatter
-				"isort", -- python formatter
+				-- "black", -- python formatter
+				"isort", -- python formatter (import sort)
 				"prettier", -- prettier formatter
 				"stylua", -- lua formatter
 				"tex-fmt", -- latex formatter
+				"topiary", -- shell formatter, openscad
+				"ruff", -- python formatter
 
 				"ansible-lint", -- ansible linter
 				"jsonlint", -- json linter
 				"markdownlint-cli2", -- markdown linter
 				"pylint", -- python linter
+				"shellcheck", -- sh linter
 				"vale", -- latex linter
 			},
 			auto_update = true, -- default: false, automatic tool updates

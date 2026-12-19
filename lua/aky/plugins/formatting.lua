@@ -13,8 +13,8 @@ return {
 				markdown = { "prettier" },
 				c = { "ast-grep" },
 				lua = { "stylua" },
-				python = { "isort", "black", "autopep8" },
-				openscad = { "ast-grep" },
+				python = { "isort", "ruff_format", "autopep8" },
+				openscad = { "topiary", "ast-grep", "LSP" },
 			},
 			format_on_save = {
 				lsp_fallback = true,
