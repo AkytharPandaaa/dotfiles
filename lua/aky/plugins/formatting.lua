@@ -5,16 +5,22 @@ return {
 		local conform = require("conform")
 
 		conform.setup({
+			formatters = {
+				topiary = {
+					command = "topiary",
+					args = { "format", "--language", "openscad" },
+				},
+			},
 			formatters_by_ft = {
+				c = { "ast-grep" },
 				css = { "prettier" },
 				html = { "prettier" },
 				json = { "prettier" },
-				yaml = { "prettier" },
-				markdown = { "prettier" },
-				c = { "ast-grep" },
 				lua = { "stylua" },
+				markdown = { "prettier" },
+				openscad = { "topiary" },
 				python = { "ruff_format", "autopep8" },
-				openscad = { "topiary", "ast-grep", "LSP" },
+				yaml = { "prettier" },
 			},
 			format_on_save = {
 				lsp_fallback = true,
