@@ -71,6 +71,18 @@ hl.window_rule({
 	move = { "(monitor_w*0.5-window_w*0.5)", "(monitor_h*0.5-window_h*0.5)" },
 })
 hl.window_rule({
+	name = "RED Launcher",
+	match = {
+		initial_class = "^(steam_app_1091500)$",
+		initial_title = "^(REDlauncher)$",
+	},
+
+	float = true,
+	fullscreen = false,
+	size = { 1280, 768 },
+	move = { "(monitor_w*0.5-window_w*0.5)", "(monitor_h*0.5-window_h*0.5)" },
+})
+hl.window_rule({
 	name = "Wine Config",
 	match = {
 		class = "^(steam_proton)$",
