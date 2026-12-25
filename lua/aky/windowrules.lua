@@ -517,3 +517,20 @@ hl.window_rule({
 	size = { 640, 200 },
 	move = { "(monitor_w*0.5-window_w*0.5)", "(monitor_h*0.5-window_h*0.5)" },
 })
+
+hl.window_rule({
+	name = "Overlayed",
+	match = {
+		initial_class = "^(overlayed)$",
+		initial_title = "^(Overlayed - Main)$",
+	},
+
+	no_focus = true,
+	no_initial_focus = true,
+	border_size = 0,
+
+	pin = true,
+	float = true,
+	size = { 250, 350 },
+	move = { "(monitor_w-window_w)", "(monitor_h*0.4-window_h*0.5)" },
+})
