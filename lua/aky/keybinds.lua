@@ -2,6 +2,7 @@
 -- PROGRAMS
 -- ------------------------------------------------------------
 
+local calculator = "rofi -show calc -modi calc -no-show-match -no-sort -theme themes/rose-pine/rose-pine-moon.rasi"
 local fileManager = "dolphin" -- "thunar" -- "dolphin"
 local spotlight = 'fuzzel --config="$HOME/.config/fuzzel/fuzzel.ini"'
 
@@ -60,6 +61,10 @@ hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+
+-- special multimedia keys
+hl.bind("XF86Calculator", hl.dsp.exec_cmd(calculator))
+hl.bind("CTRL + SPACE", hl.dsp.exec_cmd(calculator))
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind(
