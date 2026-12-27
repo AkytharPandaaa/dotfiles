@@ -47,7 +47,7 @@ hl.window_rule({
 
 	float = true,
 	no_initial_focus = true,
-	move = { "(monitor_w*0.85-window_w*0.5)", "45" },
+	move = { "(monitor_w*0.85-window_w*0.5)", "40" },
 })
 hl.window_rule({
 	name = "Steam Games",
@@ -246,7 +246,7 @@ hl.window_rule({
 	size = { 853, 480 },
 	persistent_size = true,
 	no_initial_focus = true,
-	move = { "(monitor_w-window_w-7)", "(monitor_h*0.03+45)" },
+	move = { "(monitor_w-window_w-7)", "40" },
 })
 -- Media Players
 hl.window_rule({
@@ -266,7 +266,7 @@ hl.window_rule({
 
 	float = true,
 	size = { 853, 480 },
-	move = { "(monitor_w-window_w)", 45 },
+	move = { "(monitor_w-window_w)", "40" },
 })
 
 -- Thunar
@@ -279,7 +279,7 @@ hl.window_rule({
 
 	float = true,
 	size = { 550, 120 },
-	move = { "(monitor_w*0.5-window_w*0.5)", "45" },
+	move = { "(monitor_w*0.5-window_w*0.5)", "40" },
 })
 hl.window_rule({
 	name = "Thunar file rename",
@@ -466,7 +466,7 @@ hl.window_rule({
 	pin = true,
 	float = true,
 	size = { 540, 360 },
-	move = { "(monitor_w*0.9-window_w*0.5)", "45" },
+	move = { "(monitor_w*0.9-window_w*0.5)", "40" },
 })
 
 hl.window_rule({
@@ -503,7 +503,7 @@ hl.window_rule({
 	pin = true,
 	float = true,
 	size = { 500, 800 },
-	move = { "(monitor_w*0.9-window_w*0.5)", "45" },
+	move = { "(monitor_w*0.9-window_w*0.5)", "40" },
 })
 
 hl.window_rule({
@@ -532,5 +532,6 @@ hl.window_rule({
 	pin = true,
 	float = true,
 	size = { 250, 350 },
-	move = { "(monitor_w-window_w)", "(monitor_h*0.4-window_h*0.5)" },
+	-- move = { "(monitor_w-window_w)", "(monitor_h*0.4-window_h*0.5)" },
+	move = { "(monitor_w-window_w)", "40" },
 })
