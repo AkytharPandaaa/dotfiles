@@ -533,5 +533,5 @@ hl.window_rule({
 	float = true,
 	size = { 250, 350 },
 	-- move = { "(monitor_w-window_w)", "(monitor_h*0.4-window_h*0.5)" },
-	move = { "(monitor_w-window_w)", "40" },
+	move = { "(monitor_w-window_w)", "40+window_h*0.5" },
 })
