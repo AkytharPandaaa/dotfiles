@@ -42,7 +42,7 @@ hl.on("hyprland.start", function()
 
 	-- delayed services
 	--socket.sleep(10)
-	hl.exec_cmd("uxplay") -- AirPlay server
+	-- hl.exec_cmd("uxplay") -- AirPlay server
 	hl.exec_cmd("Telegram", { workspace = "4 silent" }) -- messages
 
 	-- notification service fix:
