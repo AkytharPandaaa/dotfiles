@@ -19,7 +19,7 @@ return {
 				lua = { "stylua" },
 				markdown = { "prettier" },
 				openscad = { "topiary" },
-				python = { "ruff_format", "autopep8" },
+				python = { "ruff_format" },
 				yaml = { "prettier" },
 			},
 			format_on_save = {
